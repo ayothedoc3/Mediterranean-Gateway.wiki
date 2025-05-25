@@ -1,5 +1,3 @@
-# 🛠️ Technical Architecture
-
 ## System Overview
 
 Nordic Explorer is built as a modern, scalable web application using Streamlit framework with a focus on performance, multilingual support, and user experience optimization for adventure travel planning.
